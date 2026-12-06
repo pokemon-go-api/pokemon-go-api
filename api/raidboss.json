@@ -1,0 +1,879 @@
+{
+    "currentList": {
+        "mega": [
+            {
+                "id": "SLOWBRO",
+                "form": "SLOWBRO_MEGA",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.s.icon.png"
+                },
+                "level": "mega",
+                "names": {
+                    "English": "Mega Slowbro",
+                    "German": "Mega-Lahmus",
+                    "French": "M\u00e9ga-Flagadoss",
+                    "Italian": "MegaSlowbro",
+                    "Japanese": "\u30e1\u30ac\u30e4\u30c9\u30e9\u30f3",
+                    "Korean": "\uba54\uac00\uc57c\ub3c4\ub780",
+                    "Spanish": "Mega-Slowbro"
+                },
+                "shiny": true,
+                "types": [
+                    "Water",
+                    "Psychic"
+                ],
+                "counter": {
+                    "Bug": 1.6,
+                    "Dark": 1.6,
+                    "Electric": 1.6,
+                    "Ghost": 1.6,
+                    "Grass": 1.6
+                },
+                "weather": [
+                    "rain",
+                    "windy"
+                ],
+                "cpRange": [
+                    1382,
+                    1454
+                ],
+                "cpRangeBoost": [
+                    1728,
+                    1817
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 2.239
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.574
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.37
+                    }
+                }
+            }
+        ],
+        "lvl5": [
+            {
+                "id": "REGIDRAGO",
+                "form": "REGIDRAGO",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm895.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm895.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Regidrago",
+                    "German": "Regidrago",
+                    "French": "Regidrago",
+                    "Italian": "Regidrago",
+                    "Japanese": "\u30ec\u30b8\u30c9\u30e9\u30b4",
+                    "Korean": "\ub808\uc9c0\ub4dc\ub798\uace0",
+                    "Spanish": "Regidrago"
+                },
+                "shiny": true,
+                "types": [
+                    "Dragon"
+                ],
+                "counter": {
+                    "Dragon": 1.6,
+                    "Fairy": 1.6,
+                    "Ice": 1.6
+                },
+                "weather": [
+                    "windy"
+                ],
+                "cpRange": [
+                    1614,
+                    1699
+                ],
+                "cpRangeBoost": [
+                    2017,
+                    2124
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 1.439
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.9955
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.8694
+                    }
+                }
+            }
+        ],
+        "lvl3": [
+            {
+                "id": "PYUKUMUKU",
+                "form": "PYUKUMUKU",
+                "costume": null,
+                "assets": null,
+                "level": "lvl3",
+                "names": {
+                    "English": "Pyukumuku",
+                    "German": "Gufa",
+                    "French": "Concombaffe",
+                    "Italian": "Pyukumuku",
+                    "Japanese": "\u30ca\u30de\u30b3\u30d6\u30b7",
+                    "Korean": "\ud574\ubb34\uae30",
+                    "Spanish": "Pyukumuku"
+                },
+                "shiny": true,
+                "types": [
+                    "Water"
+                ],
+                "counter": {
+                    "Electric": 1.6,
+                    "Grass": 1.6
+                },
+                "weather": [
+                    "rain"
+                ],
+                "cpRange": [
+                    729,
+                    784
+                ],
+                "cpRangeBoost": [
+                    912,
+                    980
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 1.029
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.7557
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.6645
+                    }
+                }
+            }
+        ],
+        "lvl1": [
+            {
+                "id": "DIGLETT",
+                "form": "DIGLETT_ALOLA",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm50.fALOLA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm50.fALOLA.s.icon.png"
+                },
+                "level": "lvl1",
+                "names": {
+                    "English": "Alolan Diglett",
+                    "German": "Alola-Digda",
+                    "French": "Taupiqueur d'Alola",
+                    "Italian": "Diglett di Alola",
+                    "Japanese": "\u30a2\u30ed\u30fc\u30e9 \u30c7\u30a3\u30b0\u30c0",
+                    "Korean": "\uc54c\ub85c\ub77c \ub514\uadf8\ub2e4",
+                    "Spanish": "Diglett de Alola"
+                },
+                "shiny": true,
+                "types": [
+                    "Ground",
+                    "Steel"
+                ],
+                "counter": {
+                    "Fighting": 1.6,
+                    "Fire": 1.6,
+                    "Ground": 1.6,
+                    "Water": 1.6
+                },
+                "weather": [
+                    "sunny",
+                    "snow"
+                ],
+                "cpRange": [
+                    352,
+                    389
+                ],
+                "cpRangeBoost": [
+                    440,
+                    486
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.05817
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.04643
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.04084
+                    }
+                }
+            },
+            {
+                "id": "FRILLISH",
+                "form": "FRILLISH_FEMALE",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm592.fFEMALE.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm592.fFEMALE.s.icon.png"
+                },
+                "level": "lvl1",
+                "names": {
+                    "English": "Frillish (Female)",
+                    "German": "Quabbel (Weiblich)",
+                    "French": "Viskuse (Femelle)",
+                    "Italian": "Frillish (Femmina)",
+                    "Japanese": "\u30d7\u30eb\u30ea\u30eb (\u30e1\u30b9)",
+                    "Korean": "\ud0f1\uadf8\ub9b4 (\uc554\ucef7\uc758 \ubaa8\uc2b5)",
+                    "Spanish": "Frillish (Hembra)"
+                },
+                "shiny": true,
+                "types": [
+                    "Water",
+                    "Ghost"
+                ],
+                "counter": {
+                    "Dark": 1.6,
+                    "Electric": 1.6,
+                    "Ghost": 1.6,
+                    "Grass": 1.6
+                },
+                "weather": [
+                    "rain",
+                    "fog"
+                ],
+                "cpRange": [
+                    668,
+                    718
+                ],
+                "cpRangeBoost": [
+                    835,
+                    898
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.08934
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.06423
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.06061
+                    }
+                }
+            },
+            {
+                "id": "FRILLISH",
+                "form": "FRILLISH",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm592.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm592.s.icon.png"
+                },
+                "level": "lvl1",
+                "names": {
+                    "English": "Frillish",
+                    "German": "Quabbel",
+                    "French": "Viskuse",
+                    "Italian": "Frillish",
+                    "Japanese": "\u30d7\u30eb\u30ea\u30eb",
+                    "Korean": "\ud0f1\uadf8\ub9b4",
+                    "Spanish": "Frillish"
+                },
+                "shiny": true,
+                "types": [
+                    "Water",
+                    "Ghost"
+                ],
+                "counter": {
+                    "Dark": 1.6,
+                    "Electric": 1.6,
+                    "Ghost": 1.6,
+                    "Grass": 1.6
+                },
+                "weather": [
+                    "rain",
+                    "fog"
+                ],
+                "cpRange": [
+                    668,
+                    718
+                ],
+                "cpRangeBoost": [
+                    835,
+                    898
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.08934
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.06423
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.06061
+                    }
+                }
+            },
+            {
+                "id": "SANDYGAST",
+                "form": "SANDYGAST",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm769.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm769.s.icon.png"
+                },
+                "level": "lvl1",
+                "names": {
+                    "English": "Sandygast",
+                    "German": "Sankabuh",
+                    "French": "Bacabouh",
+                    "Italian": "Sandygast",
+                    "Japanese": "\u30b9\u30ca\u30d0\u30a1",
+                    "Korean": "\ubaa8\ub798\uafcd",
+                    "Spanish": "Sandygast"
+                },
+                "shiny": true,
+                "types": [
+                    "Ghost",
+                    "Ground"
+                ],
+                "counter": {
+                    "Dark": 1.6,
+                    "Ghost": 1.6,
+                    "Grass": 1.6,
+                    "Ice": 1.6,
+                    "Water": 1.6
+                },
+                "weather": [
+                    "sunny",
+                    "fog"
+                ],
+                "cpRange": [
+                    655,
+                    705
+                ],
+                "cpRangeBoost": [
+                    819,
+                    881
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.07887
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.06417
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.06057
+                    }
+                }
+            }
+        ],
+        "shadow_lvl5": [
+            {
+                "id": "DIALGA",
+                "form": "DIALGA",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm483.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm483.s.icon.png"
+                },
+                "level": "shadow_lvl5",
+                "names": {
+                    "English": "Dialga",
+                    "German": "Dialga",
+                    "French": "Dialga",
+                    "Italian": "Dialga",
+                    "Japanese": "\u30c7\u30a3\u30a2\u30eb\u30ac",
+                    "Korean": "\ub514\uc544\ub8e8\uac00",
+                    "Spanish": "Dialga"
+                },
+                "shiny": true,
+                "types": [
+                    "Steel",
+                    "Dragon"
+                ],
+                "counter": {
+                    "Fighting": 1.6,
+                    "Ground": 1.6
+                },
+                "weather": [
+                    "windy",
+                    "snow"
+                ],
+                "cpRange": [
+                    2217,
+                    2307
+                ],
+                "cpRangeBoost": [
+                    2771,
+                    2884
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 4.006372
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 2.450342
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 2.0879276
+                    }
+                }
+            }
+        ],
+        "shadow_lvl3": [
+            {
+                "id": "ONIX",
+                "form": "ONIX",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm95.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm95.s.icon.png"
+                },
+                "level": "shadow_lvl3",
+                "names": {
+                    "English": "Onix",
+                    "German": "Onix",
+                    "French": "Onix",
+                    "Italian": "Onix",
+                    "Japanese": "\u30a4\u30ef\u30fc\u30af",
+                    "Korean": "\ub871\uc2a4\ud1a4",
+                    "Spanish": "Onix"
+                },
+                "shiny": true,
+                "types": [
+                    "Rock",
+                    "Ground"
+                ],
+                "counter": {
+                    "Grass": 2.56,
+                    "Water": 2.56,
+                    "Fighting": 1.6,
+                    "Ground": 1.6,
+                    "Ice": 1.6,
+                    "Steel": 1.6
+                },
+                "weather": [
+                    "sunny",
+                    "partlycloudy_day"
+                ],
+                "cpRange": [
+                    580,
+                    629
+                ],
+                "cpRangeBoost": [
+                    725,
+                    787
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 1.409
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.032
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.9187
+                    }
+                }
+            },
+            {
+                "id": "LAPRAS",
+                "form": "LAPRAS",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm131.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm131.s.icon.png"
+                },
+                "level": "shadow_lvl3",
+                "names": {
+                    "English": "Lapras",
+                    "German": "Lapras",
+                    "French": "Lokhlass",
+                    "Italian": "Lapras",
+                    "Japanese": "\u30e9\u30d7\u30e9\u30b9",
+                    "Korean": "\ub77c\ud504\ub77c\uc2a4",
+                    "Spanish": "Lapras"
+                },
+                "shiny": true,
+                "types": [
+                    "Water",
+                    "Ice"
+                ],
+                "counter": {
+                    "Electric": 1.6,
+                    "Fighting": 1.6,
+                    "Grass": 1.6,
+                    "Rock": 1.6
+                },
+                "weather": [
+                    "rain",
+                    "snow"
+                ],
+                "cpRange": [
+                    1435,
+                    1509
+                ],
+                "cpRangeBoost": [
+                    1794,
+                    1886
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 1.839
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.258
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.098
+                    }
+                }
+            },
+            {
+                "id": "STANTLER",
+                "form": "STANTLER",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm234.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm234.s.icon.png"
+                },
+                "level": "shadow_lvl3",
+                "names": {
+                    "English": "Stantler",
+                    "German": "Damhirplex",
+                    "French": "Cerfrousse",
+                    "Italian": "Stantler",
+                    "Japanese": "\u30aa\u30c9\u30b7\u30b7",
+                    "Korean": "\ub178\ub77c\ud0a4",
+                    "Spanish": "Stantler"
+                },
+                "shiny": true,
+                "types": [
+                    "Normal"
+                ],
+                "counter": {
+                    "Fighting": 1.6
+                },
+                "weather": [
+                    "partlycloudy_day"
+                ],
+                "cpRange": [
+                    1170,
+                    1236
+                ],
+                "cpRangeBoost": [
+                    1463,
+                    1546
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 1.368
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.9567
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.8251
+                    }
+                }
+            }
+        ],
+        "shadow_lvl1": [
+            {
+                "id": "DRATINI",
+                "form": "DRATINI",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm147.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm147.s.icon.png"
+                },
+                "level": "shadow_lvl1",
+                "names": {
+                    "English": "Dratini",
+                    "German": "Dratini",
+                    "French": "Minidraco",
+                    "Italian": "Dratini",
+                    "Japanese": "\u30df\u30cb\u30ea\u30e5\u30a6",
+                    "Korean": "\ubbf8\ub1fd",
+                    "Spanish": "Dratini"
+                },
+                "shiny": true,
+                "types": [
+                    "Dragon"
+                ],
+                "counter": {
+                    "Dragon": 1.6,
+                    "Fairy": 1.6,
+                    "Ice": 1.6
+                },
+                "weather": [
+                    "windy"
+                ],
+                "cpRange": [
+                    529,
+                    574
+                ],
+                "cpRangeBoost": [
+                    661,
+                    717
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.06354587
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.051081475
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.046984095
+                    }
+                }
+            },
+            {
+                "id": "CACNEA",
+                "form": "CACNEA",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm331.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm331.s.icon.png"
+                },
+                "level": "shadow_lvl1",
+                "names": {
+                    "English": "Cacnea",
+                    "German": "Tuska",
+                    "French": "Cacnea",
+                    "Italian": "Cacnea",
+                    "Japanese": "\u30b5\u30dc\u30cd\u30a2",
+                    "Korean": "\uc120\uc778\uc655",
+                    "Spanish": "Cacnea"
+                },
+                "shiny": true,
+                "types": [
+                    "Grass"
+                ],
+                "counter": {
+                    "Bug": 1.6,
+                    "Fire": 1.6,
+                    "Flying": 1.6,
+                    "Ice": 1.6,
+                    "Poison": 1.6
+                },
+                "weather": [
+                    "sunny"
+                ],
+                "cpRange": [
+                    658,
+                    709
+                ],
+                "cpRangeBoost": [
+                    822,
+                    887
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.04721
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.0398
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.0361
+                    }
+                }
+            },
+            {
+                "id": "INKAY",
+                "form": "INKAY",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm686.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm686.s.icon.png"
+                },
+                "level": "shadow_lvl1",
+                "names": {
+                    "English": "Inkay",
+                    "German": "Iscalar",
+                    "French": "Sepiatop",
+                    "Italian": "Inkay",
+                    "Japanese": "\u30de\u30fc\u30a4\u30fc\u30ab",
+                    "Korean": "\uc624\ucf00\uc774\uc9d5",
+                    "Spanish": "Inkay"
+                },
+                "shiny": true,
+                "types": [
+                    "Dark",
+                    "Psychic"
+                ],
+                "counter": {
+                    "Bug": 2.56,
+                    "Fairy": 1.6
+                },
+                "weather": [
+                    "windy",
+                    "fog"
+                ],
+                "cpRange": [
+                    486,
+                    529
+                ],
+                "cpRangeBoost": [
+                    608,
+                    662
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 0.0457
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 0.03938
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 0.03723
+                    }
+                }
+            }
+        ]
+    },
+    "graphics": {
+        "German": {
+            "svg": "/api/graphics/German/default.svg",
+            "png": "/api/graphics/German/default.png",
+            "sha512": "9adbd820822347f66e6160a0022a400ca5803efb7c667a1f1c0fa19d60334568bc624f03bea5521c70955829d258d2c592ae9b22b9b9fe9f5bb243979afe0455"
+        },
+        "English": {
+            "svg": "/api/graphics/English/default.svg",
+            "png": "/api/graphics/English/default.png",
+            "sha512": "c136b0a79f87dabb0f485dd58953875e0f1c771ab49ee726adf398354a6e09559382c3c822de7d9339313303e92b7f190be2b612c15320c0d795bc77b5a5389b"
+        }
+    }
+}
