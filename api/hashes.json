@@ -1,0 +1,8 @@
+{
+    "sha512": {
+        "maxbattles.json": "f63de434c035bb6c91ddf350acbc4b6770ef1513c87fce2aa18a844d6f376dd1ad287cf770ccc3803bf01cc4fe7dc0e2fba3eaf0afaf7c870b85a7f9df686e25",
+        "raidboss.json": "ba3f3688cc5da04672b96f26527616e6bbf9fa99dfa9de066e285d9e72a428b59bfd0e4cae968c28e66d671b58a3a5e4f63bff7ab235acb95a57fb5eda5ee64a",
+        "pokedex.json": "423fd9d9a2dc357921d937b90e8dc2bb7a0f6c101d6f0cd8a0488cce2df55d55700cb7d40681cc8c54ea028ea44f50770df233451f6ecfc7fc0aa6adb41854eb",
+        "quests.json": "b25b294cb4deb69ea00a4c3cf3113904801b6015e5956bd019a8570b1fe1d6040e944ef3cdee16d0a46503ca6e659a25f21cf9ceddc13f352a3c98138c15d6af"
+    }
+}
